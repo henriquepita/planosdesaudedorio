@@ -16,22 +16,18 @@
 <link rel="icon" type="image/png" sizes="512x512" href="assets/48ccd413fbd792a5.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/698d76756e725e95.png">
 
-<!-- ============================================================
-     GOOGLE SEARCH CONSOLE
-     Quando verificar o domínio, cole aqui a meta tag fornecida
-     pelo Search Console, por exemplo:
-     <meta name="google-site-verification" content="CODIGO_DO_SEARCH_CONSOLE">
-     ============================================================ -->
+<!-- Google Search Console: propriedade de domínio planosdesaudedorio.com.br
+     já verificada por DNS (registro TXT no Registro.br), sem meta tag. -->
 
-<!-- ============================================================
-     GOOGLE ANALYTICS 4 (GA4)
-     Cole aqui o código de medição da sua conta (o trecho que o
-     Google Analytics fornece em Administrador, Fluxos de dados),
-     trocando o ID de exemplo G-XXXXXXXXXX pelo ID real da
-     propriedade GA4. Os cliques de WhatsApp desta página já
-     disparam o evento "clique_whatsapp" automaticamente quando
-     o GA4 estiver ativo.
-     ============================================================ -->
+<!-- Google Analytics 4 (GA4): page_view automático e evento
+     "clique_whatsapp" nos botões de WhatsApp (data-evento). -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BL08M3L2CJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BL08M3L2CJ');
+</script>
 
 <!-- Open Graph: imagem e texto ao compartilhar no WhatsApp, Instagram e Facebook -->
 <meta property="og:type" content="website">
