@@ -15,8 +15,46 @@ input[type=text],input[type=number],select{width:100%;padding:13px;border:2px so
 label.campo{display:block;font-weight:800;margin:14px 0}label.campo span{display:block;margin-bottom:6px}
 .btn{display:inline-block;background:#16a34a;color:#fff;text-decoration:none;font-weight:900;padding:15px 22px;border-radius:999px;border:0;font:inherit;cursor:pointer;margin:6px 8px 6px 0}
 .btn2{background:#0b3b6e}.aviso{background:#fff7d6;border:2px solid #f2d06b;border-radius:12px;padding:12px;display:none}
-footer{background:#0b3b6e;color:#fff;padding:24px 20px}footer a{color:#fff}</style></head><body>
-<header><a href="index.html">← Planos de Saúde do Rio de Janeiro</a></header>
+footer{background:#0b3b6e;color:#fff;padding:24px 20px}footer a{color:#fff}
+  /* Menu hambúrguer */
+  .btn-menu{flex:none;width:48px;height:48px;border:2px solid #bcd4f5;border-radius:12px;background:#fff;cursor:pointer;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+  .btn-menu span{display:block;width:22px;height:3px;border-radius:2px;background:#0b3b6e;transition:transform .2s ease,opacity .2s ease}
+  .btn-menu.aberto span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .btn-menu.aberto span:nth-child(2){opacity:0}
+  .btn-menu.aberto span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  .btn-menu:focus-visible{outline:3px solid rgba(11,94,215,.45);outline-offset:2px}
+  .fundo-menu{position:fixed;inset:0;background:rgba(4,38,94,.45);z-index:90;opacity:0;pointer-events:none;transition:opacity .2s ease}
+  .fundo-menu.aberto{opacity:1;pointer-events:auto}
+  .painel-menu{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:#fff;z-index:95;box-shadow:8px 0 30px rgba(4,38,94,.25);transform:translateX(-105%);transition:transform .25s ease;overflow-y:auto;padding:20px 18px 28px}
+  .painel-menu.aberto{transform:translateX(0)}
+  .painel-menu h2{font-size:1.05rem;color:#0b3b6e;margin:4px 0 14px}
+  .painel-menu a{display:flex;align-items:center;min-height:48px;padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:800;color:#16324f}
+  .painel-menu a:hover,.painel-menu a:focus-visible{background:#eaf2ff}
+  .painel-menu .grupo{margin:16px 0 4px;font-size:.78rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:#5b7a99;padding:0 12px}
+  .painel-menu .menu-wa{background:#16a34a;color:#fff;justify-content:center;margin-top:18px;border-radius:999px}
+  .painel-menu .menu-wa:hover{background:#0d7a40}
+  @media (max-width:960px){header nav[aria-label="Menu principal"]{display:none}}
+  @media (prefers-reduced-motion:reduce){.painel-menu,.fundo-menu,.btn-menu span{transition:none}}
+
+  header{display:flex;align-items:center;justify-content:space-between;gap:14px}
+</style></head><body>
+<header><a href="index.html">← Planos de Saúde do Rio de Janeiro</a><button class="btn-menu" id="btn-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="painel-menu"><span></span><span></span><span></span></button></header>
+<div class="fundo-menu" id="fundo-menu" hidden></div>
+<aside class="painel-menu" id="painel-menu" aria-label="Menu do site" aria-hidden="true">
+  <h2>Planos de Saúde do Rio</h2>
+  <a href="index.html#inicio">Início</a>
+  <a href="index.html#operadoras">Operadoras</a>
+  <a href="index.html#cotacao">Cotação</a>
+  <a href="index.html#rede-credenciada">Hospitais credenciados</a>
+  <a href="index.html#como-contratar">Como contratar</a>
+  <a href="index.html#duvidas">Dúvidas</a>
+  <p class="grupo">Cotar por modalidade</p>
+  <a href="plano-de-saude-individual.html">Plano individual/familiar</a>
+  <a href="plano-coletivo-por-adesao.html">Coletivo por adesão</a>
+  <a href="plano-empresarial-mei.html">Empresarial/MEI</a>
+  <a class="menu-wa" href="https://wa.me/5521965847282" target="_blank" rel="noopener">Cotação no WhatsApp</a>
+</aside>
+
 <main class="wrap"><h1>Plano de saúde empresarial e para MEI no Rio de Janeiro</h1><p class="lead">Para empresas e MEI com CNPJ aberto há mais de 6 meses, para sócios, funcionários e dependentes conforme a regra de cada operadora.</p>
 <p>Consultor <strong>José Henrique</strong> · WhatsApp <a href="https://wa.me/5521965847282">21 96584-7282</a> · <a href="mailto:planosdesaudedoriodejaneiro@gmail.com">planosdesaudedoriodejaneiro@gmail.com</a></p>
 <form class="card" id="funil">
@@ -81,4 +119,17 @@ document.getElementById('funil').addEventListener('submit',function(e){e.prevent
  if(window.gtag)gtag('event','clique_whatsapp',{event_category:'cotacao',event_label:MOD});
  window.open('https://wa.me/5521965847282?text='+encodeURIComponent(mensagem()),'_blank');});
 document.getElementById('email').addEventListener('click',function(){this.href='mailto:planosdesaudedoriodejaneiro@gmail.com?subject='+encodeURIComponent('Cotação '+MOD)+'&body='+encodeURIComponent(mensagem());});
-</script></body></html>
+</script>
+<script>
+(function(){
+  var btn=document.getElementById('btn-menu'),painel=document.getElementById('painel-menu'),fundo=document.getElementById('fundo-menu');
+  if(!btn||!painel||!fundo)return;
+  function fechar(){btn.classList.remove('aberto');painel.classList.remove('aberto');fundo.classList.remove('aberto');fundo.hidden=true;btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Abrir menu');painel.setAttribute('aria-hidden','true');}
+  function abrir(){btn.classList.add('aberto');painel.classList.add('aberto');fundo.hidden=false;requestAnimationFrame(function(){fundo.classList.add('aberto');});btn.setAttribute('aria-expanded','true');btn.setAttribute('aria-label','Fechar menu');painel.setAttribute('aria-hidden','false');}
+  btn.addEventListener('click',function(){painel.classList.contains('aberto')?fechar():abrir();});
+  fundo.addEventListener('click',fechar);
+  painel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',fechar);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar();});
+})();
+</script>
+</body></html>
