@@ -9,8 +9,13 @@ header{background:#0b3b6e;color:#fff;padding:14px 20px}header a{color:#fff;text-
 .wrap{max-width:900px;margin:auto;padding:24px 18px 48px}h1{color:#0b3b6e;line-height:1.15}.lead{font-size:1.08rem}
 .card{background:#fff;border:2px solid #d7e6f5;border-radius:18px;padding:22px;margin:20px 0}fieldset{border:0;padding:0;margin:0 0 22px}
 legend{font-weight:900;color:#0b3b6e;font-size:1.05rem;margin-bottom:12px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
-.op,.opcao{display:flex;gap:10px;align-items:center;border:2px solid #d7e6f5;border-radius:14px;padding:12px;cursor:pointer;background:#fff;font-weight:700}
-.op img{max-width:110px;max-height:44px;object-fit:contain}.op-texto{color:#0b3b6e}
+.opcao{display:flex;gap:10px;align-items:center;border:2px solid #d7e6f5;border-radius:14px;padding:12px;cursor:pointer;background:#fff;font-weight:700}
+.grid-ops{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.op{position:relative;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;text-align:center;border:2px solid #d7e6f5;border-radius:14px;padding:16px 12px 14px;cursor:pointer;background:#fff;font-weight:700;min-height:118px}
+.op input[type=checkbox]{position:absolute;top:10px;left:10px;width:18px;height:18px;margin:0;accent-color:#0b3b6e}
+.op img{display:block;max-width:120px;max-height:46px;object-fit:contain}
+.op span{display:block;line-height:1.35}
+.op-texto{color:#0b3b6e;font-size:1.05rem}
 input[type=text],input[type=number],select{width:100%;padding:13px;border:2px solid #d7e6f5;border-radius:12px;font:inherit}
 label.campo{display:block;font-weight:800;margin:14px 0}label.campo span{display:block;margin-bottom:6px}
 .btn{display:inline-block;background:#16a34a;color:#fff;text-decoration:none;font-weight:900;padding:15px 22px;border-radius:999px;border:0;font:inherit;cursor:pointer;margin:6px 8px 6px 0}
@@ -62,7 +67,7 @@ footer{background:#0b3b6e;color:#fff;padding:24px 20px}footer a{color:#fff}
 <form class="card" id="funil">
 <fieldset><legend>1. Você está cotando para empresa ou MEI?</legend><div class="grid"><label class="opcao"><input type="radio" name="perfil" value="Empresa"><span>Empresa</span></label>
 <label class="opcao"><input type="radio" name="perfil" value="MEI"><span>MEI</span></label></div><fieldset><legend>MEI: CNPJ aberto há mais de 6 meses?</legend><div class="grid"><label class="opcao"><input type="radio" name="cnpj" value="Sim"><span>Sim</span></label><label class="opcao"><input type="radio" name="cnpj" value="Não"><span>Não</span></label><label class="opcao"><input type="radio" name="cnpj" value="Não sei"><span>Não sei</span></label></div></fieldset></fieldset>
-<fieldset><legend>2. Quais operadoras quer comparar? (pode marcar várias)</legend><div class="grid"><label class="op"><input type="checkbox" name="operadora" value="Amil" data-min="2"><img src="assets/e0eafdc2d8b5e386.png" alt="Logo Amil" loading="lazy"><span>Amil · a partir de 2 vida(s)</span></label>
+<fieldset><legend>2. Quais operadoras quer comparar? (pode marcar várias)</legend><div class="grid grid-ops"><label class="op"><input type="checkbox" name="operadora" value="Amil" data-min="2"><img src="assets/e0eafdc2d8b5e386.png" alt="Logo Amil" loading="lazy"><span>Amil · a partir de 2 vida(s)</span></label>
 <label class="op"><input type="checkbox" name="operadora" value="Assim Saúde" data-min="2"><img src="assets/4bf6801965c85ded.png" alt="Logo Assim Saúde" loading="lazy"><span>Assim Saúde · a partir de 2 vida(s)</span></label>
 <label class="op"><input type="checkbox" name="operadora" value="Bradesco Saúde" data-min="3"><span class="op-texto">Bradesco Saúde</span><span>Bradesco Saúde · a partir de 3 vida(s)</span></label>
 <label class="op"><input type="checkbox" name="operadora" value="Cemeru" data-min="2"><img src="assets/08c7c17f46f9204e.png" alt="Logo Cemeru" loading="lazy"><span>Cemeru · a partir de 2 vida(s)</span></label>
