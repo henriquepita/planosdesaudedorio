@@ -403,6 +403,9 @@
   .regioes .ops{justify-content:flex-start}
   .regioes p{color:var(--suave);margin:18px 0 20px}
   .regioes .btn{width:100%}
+  .ops-botoes{display:flex;flex-wrap:wrap;gap:9px}
+  .ops-botoes a{border:1.5px solid var(--linha);border-radius:999px;padding:9px 17px;font-weight:800;color:var(--azul);background:#fbfdff;min-height:42px;display:inline-flex;align-items:center;text-decoration:none}
+  .ops-botoes a:hover{border-color:var(--verde);color:var(--verde-escuro,#087a4b)}
 
   /* Cards para quem */
   .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -1071,22 +1074,19 @@
     <div class="wrap duas">
       <div>
         <h2 id="titulo-hospitais">Rede credenciada perto da sua casa</h2>
-        <p class="lead">Preço importa, mas o que decide é onde você vai ser atendido. Por isso a rede é conferida na sua região antes de fechar qualquer plano.</p>
+        <p class="lead">Preço importa, mas o que decide é onde você vai ser atendido. Cada operadora tem sua própria rede de hospitais, clínicas e laboratórios, e ela muda conforme o plano e a cidade.</p>
         <ul class="lista-check">
-          <li><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><strong>Zona Oeste do Rio:</strong> hospitais de referência credenciados no Amil Bronze RJ, como a Clínica Pediátrica da Barra.</span></li>
-          <li><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><strong>Emergência 24h</strong> na rede credenciada, para você não depender só do atendimento público numa urgência.</span></li>
-          <li><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><strong>Conferência antes de contratar:</strong> hospital, clínica e laboratório do seu bairro confirmados na cotação.</span></li>
+          <li><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><strong>Compare as operadoras</strong> pelo hospital que você já conhece e quer continuar usando, na capital, Baixada, Niterói, São Gonçalo e Região Serrana.</span></li>
+          <li><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><strong>Emergência 24h</strong> na rede credenciada do plano escolhido, para você não depender só do atendimento público numa urgência.</span></li>
+          <li><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><strong>Conferência antes de contratar:</strong> hospital, clínica e laboratório do seu bairro confirmados na cotação, em qualquer operadora.</span></li>
         </ul>
       </div>
       <div class="regioes">
-        <h3>Plano de saúde na capital, Baixada e Região Serrana</h3>
-        <div class="ops">
-          <span>Rio de Janeiro</span><span>Zona Oeste</span><span>Barra da Tijuca</span>
-          <span>Nova Iguaçu</span><span>Duque de Caxias</span><span>Baixada Fluminense</span>
-          <span>São Gonçalo</span><span>Niterói</span><span>Região Serrana</span>
+        <h3>Selecionar a operadora</h3>
+        <div class="ops-botoes">
+          <a href="rede-credenciada-amil.pdf" target="_blank" rel="noopener">Amil</a><a data-wa="Olá! Quero saber a rede credenciada da Assim e receber uma cotação. Minha idade é ___ , moro em ___ e o hospital que desejo é ___." data-evento="rede-assim" href="https://wa.me/5521965847282" target="_blank" rel="noopener">Assim</a><a data-wa="Olá! Quero saber a rede credenciada da Cemeru e receber uma cotação. Minha idade é ___ , moro em ___ e o hospital que desejo é ___." data-evento="rede-cemeru" href="https://wa.me/5521965847282" target="_blank" rel="noopener">Cemeru</a><a data-wa="Olá! Quero saber a rede credenciada da Klini Saúde e receber uma cotação. Minha idade é ___ , moro em ___ e o hospital que desejo é ___." data-evento="rede-klini-saúde" href="https://wa.me/5521965847282" target="_blank" rel="noopener">Klini Saúde</a><a data-wa="Olá! Quero saber a rede credenciada da Leve Saúde e receber uma cotação. Minha idade é ___ , moro em ___ e o hospital que desejo é ___." data-evento="rede-leve-saúde" href="https://wa.me/5521965847282" target="_blank" rel="noopener">Leve Saúde</a><a data-wa="Olá! Quero saber a rede credenciada da MedSênior e receber uma cotação. Minha idade é ___ , moro em ___ e o hospital que desejo é ___." data-evento="rede-medsênior" href="https://wa.me/5521965847282" target="_blank" rel="noopener">MedSênior</a><a data-wa="Olá! Quero saber a rede credenciada da Prevent Senior e receber uma cotação. Minha idade é ___ , moro em ___ e o hospital que desejo é ___." data-evento="rede-prevent-senior" href="https://wa.me/5521965847282" target="_blank" rel="noopener">Prevent Senior</a><a data-wa="Olá! Quero saber a rede credenciada da Samoc e receber uma cotação. Minha idade é ___ , moro em ___ e o hospital que desejo é ___." data-evento="rede-samoc" href="https://wa.me/5521965847282" target="_blank" rel="noopener">Samoc</a><a data-wa="Olá! Quero saber a rede credenciada da SulAmérica e receber uma cotação. Minha idade é ___ , moro em ___ e o hospital que desejo é ___." data-evento="rede-sulamérica" href="https://wa.me/5521965847282" target="_blank" rel="noopener">SulAmérica</a><a data-wa="Olá! Quero saber a rede credenciada da Unimed Regional Fluminense e receber uma cotação. Minha idade é ___ , moro em ___ e o hospital que desejo é ___." data-evento="rede-unimed-regional-fluminense" href="https://wa.me/5521965847282" target="_blank" rel="noopener">Unimed Regional Fluminense</a>
         </div>
-        <p>A rede credenciada muda por plano e por cidade. Pergunte pela sua cidade e receba os hospitais mais próximos de você junto com o preço.</p>
-        <a class="btn btn-verde" data-wa="Olá! Quero saber quais hospitais são credenciados no plano de saúde na minha cidade. Moro em ___ e tenho ___ anos." data-evento="hospitais" href="https://wa.me/5521965847282" target="_blank" rel="noopener">Receber rede da minha cidade</a>
+        <p>Toque na operadora para ver a rede ou pedir a rede credenciada dela na sua cidade, junto com o preço para a sua idade.</p>
       </div>
     </div>
   </section>
