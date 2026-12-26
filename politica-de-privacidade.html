@@ -42,8 +42,15 @@ footer{background:#0b3b6e;color:#fff;padding:24px 20px}footer a{color:#fff}
   @media (prefers-reduced-motion:reduce){.painel-menu,.fundo-menu,.btn-menu span{transition:none}}
 
   header{display:flex;align-items:center;justify-content:space-between;gap:14px}
+
+  /* Menu: hambúrguer somente em dispositivos móveis */
+  .menu-desktop{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center}
+  .menu-desktop a{color:#fff;text-decoration:none;font-weight:800;font-size:.92rem;white-space:nowrap}
+  .menu-desktop a:hover,.menu-desktop a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+  @media (min-width:961px){.btn-menu,.painel-menu,.fundo-menu{display:none!important}}
+  @media (max-width:960px){.menu-desktop,header nav[aria-label="Menu principal"]{display:none!important}.btn-menu{display:inline-flex!important}}
 </style></head><body>
-<header><a href="index.html">← Planos de Saúde do Rio de Janeiro</a><button class="btn-menu" id="btn-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="painel-menu"><span></span><span></span><span></span></button></header>
+<header><a href="index.html">← Planos de Saúde do Rio de Janeiro</a><nav class="menu-desktop" aria-label="Menu principal"><a href="index.html#inicio">Início</a><a href="index.html#operadoras">Operadoras</a><a href="index.html#rede-credenciada">Rede credenciada</a><a href="plano-de-saude-individual.html">Individual</a><a href="plano-coletivo-por-adesao.html">Coletivo</a><a href="plano-empresarial-mei.html">Empresarial/MEI</a><a href="coparticipacao-parcial-ou-total.html">Coparticipação</a><a href="https://wa.me/5521965847282" target="_blank" rel="noopener">WhatsApp</a></nav><button class="btn-menu" id="btn-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="painel-menu"><span></span><span></span><span></span></button></header>
 <div class="fundo-menu" id="fundo-menu" hidden></div>
 <aside class="painel-menu" id="painel-menu" aria-label="Menu do site" aria-hidden="true">
   <h2>Planos de Saúde do Rio</h2>
