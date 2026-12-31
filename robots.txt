@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /cotador.html
 
 Sitemap: https://www.planosdesaudedorio.com.br/sitemap.xml
